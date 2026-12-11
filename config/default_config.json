@@ -1,0 +1,33 @@
+{
+  "crawl_interval_seconds": 300,
+  "request_timeout_seconds": 15,
+  "hysteresis": 0,
+  "sources": {
+    "doji": {
+      "name": "DOJI",
+      "url": "https://giavang.org/trong-nuoc/doji/"
+    },
+    "btmh": {
+      "name": "Bảo Tín Mạnh Hải",
+      "url": "https://giavang.org/trong-nuoc/bao-tin-manh-hai/"
+    },
+    "phuquy": {
+      "name": "Phú Quý",
+      "url": "https://giavang.org/trong-nuoc/phu-quy/"
+    }
+  },
+  "default_thresholds": {
+    "doji": {
+      "buy": { "min": 130000, "max": 138000 },
+      "sell": { "min": 133000, "max": 141000 }
+    },
+    "btmh": {
+      "buy": { "min": 130000, "max": 138000 },
+      "sell": { "min": 133000, "max": 141000 }
+    },
+    "phuquy": {
+      "buy": { "min": 130000, "max": 138000 },
+      "sell": { "min": 133000, "max": 141000 }
+    }
+  }
+}
