@@ -1,0 +1,7 @@
+services:
+  gold-bot:
+    build: .
+    container_name: gold-telegram-bot
+    restart: unless-stopped
+    env_file:
+      - .env
